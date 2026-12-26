@@ -512,6 +512,7 @@ def balance_transfer_analysis(
 - [Vertex42 Debt Reduction Calculator](https://www.vertex42.com/Calculators/debt-reduction-calculator.html) — Excel template with both strategies
 - [PowerPay (Utah State University Extension)](https://powerpay.org/) — Free online debt payoff tool with both methods
 - [NerdWallet Debt Payoff Calculator](https://www.nerdwallet.com/article/finance/credit-card-debt-payoff-calculator) — Quick comparison tool
+- [Loan Payoff Time Calculator](https://z-ax.com/loancalc/loan-payoff-time-calculator/): Free browser calculator that solves the number of months for a given payment (n = -ln(1 - rB/P) / ln(1 + r)), the payment needed to be debt free by a target date, total interest and a year by year balance
 - [Federal Reserve G.19 Consumer Credit Release](https://www.federalreserve.gov/releases/g19/) — Official monthly consumer debt data
 
 ---
